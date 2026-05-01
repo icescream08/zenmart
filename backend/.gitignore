@@ -1,0 +1,6 @@
+node_modules
+.env
+zenmart.db
+zenmart.db-journal
+uploads/*
+!uploads/.gitkeep
